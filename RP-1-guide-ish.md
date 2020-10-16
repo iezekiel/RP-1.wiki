@@ -25,22 +25,22 @@ the starting contracts.
 
 A simple rocket that goes up. Based on the WAC-Corporal engine and one Tiny Tim Booster at the bottom. You can complete this two time for each of the two starting contracts.
 
-![SR 1](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SR1.png?raw=true | width=100)
+![SR 1](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SR1.png?raw=true)
 
 **SR 2**
 
 Another simple rocket based on the V-2 nazi rocket. An A-4 engine at the bottom is the only power it needs to sent the upper part into almost 300km.
 
-![SR 2](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SR2.png?raw=true | width=100)
+![SR 2](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SR2.png?raw=true)
 
 **SR Bio**
 
 Same as SR 2.
 
-![SR Bio](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SRBio.png?raw=true | width=100)
+![SR Bio](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SRBio.png?raw=true)
 
 **SR Cam**
 
 The same as SR 2 but replaced Bio capsule with the camera.
 
-![SR Cam](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SRCam.png?raw=true | width=100)
+![SR Cam](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SRCam.png?raw=true)
