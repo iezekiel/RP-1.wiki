@@ -7,6 +7,7 @@ This walkthrough will cover the order of science nodes to unlock for a specific 
 [[Target 1: Downrange Milestone (3000km) | Guide-Target-1]]
 
 [[Target 2: First Artificial Satellite | Guide-Target-2]]
+
 [[Target 3: X-Planes and Rocketplanes | Guide-Target-3]]
 
 [[Target 4: First Scientific Satellite | Guide-Target-4]]
