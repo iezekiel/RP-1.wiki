@@ -4,4 +4,4 @@ This is my "guide-ish" for RP-1 playthrough, more the way I am playing the gamen
 
 This walkthrough will cover the order of science nodes to unlock for a specific contract that is covered by a rocket. I am not gonna cover the allocation of KSC points, a lot of pain there. The path is covered on big milestones the Space program is going to, while covering smaller targets going there. You can find the mentioned crafts on the repository. I am not claiming that its even an optimal path to play RP-1, a lot smarter people can build and complete those milestones faster. All the planes are from the discord RP-1, i can`t build even the simpliest of planes.
 
-[[### Target 1: Downrange Milestone (3000km) ### | RP1-T1]]
+[[### Target 1: Downrange Milestone (3000km) ### | Guide-Target-1]]
