@@ -38,3 +38,9 @@ Same as SR 2.
 The same as SR 2 but replaced Bio capsule with the camera.
 
 ![SR Cam](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SRCam.png?raw=true)
+
+**SR 3**
+
+For our 3000km downrange we are going to copy [RTV-G-4 Bumper](https://en.wikipedia.org/wiki/RTV-G-4_Bumper) rocket. It uses SRP.mission.ks ascent profile. Prograde profile turns the rocket 10 deg early on and then follows the prograde vector until flameout in all stages.
+
+![SR 3](https://raw.githubusercontent.com/iezekiel/RP-1/main/images/SR3.png?raw=true)
